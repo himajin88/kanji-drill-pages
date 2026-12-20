@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "1",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【一日】じゅう、あそんだ。",
+    "answers": [
+      "いちにち"
+    ]
+  },
+  {
+    "id": "2",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "五月【二日】にあそぶ。",
+    "answers": [
+      "ふつか"
+    ]
+  },
+  {
+    "id": "3",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【休日】にあそぶ。",
+    "answers": [
+      "きゅうじつ"
+    ]
+  },
+  {
+    "id": "4",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "七月【四日】にあう。",
+    "answers": [
+      "よっか"
+    ]
+  },
+  {
+    "id": "5",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【手本】を見てかく。",
+    "answers": [
+      "てほん"
+    ]
+  },
+  {
+    "id": "6",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "九月【六日】に出かける。",
+    "answers": [
+      "むいか"
+    ]
+  },
+  {
+    "id": "7",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【水力】で車を回す。",
+    "answers": [
+      "すいりょく"
+    ]
+  },
+  {
+    "id": "8",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "十一月【八日】に出かける。",
+    "answers": [
+      "ようか"
+    ]
+  },
+  {
+    "id": "9",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【人目】につかないところ。",
+    "answers": [
+      "ひとめ"
+    ]
+  },
+  {
+    "id": "10",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "一月【十日】に出かける。",
+    "answers": [
+      "とおか"
+    ]
+  },
+  {
+    "id": "11",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "二月【二十日】にあう。",
+    "answers": [
+      "はつか"
+    ]
+  },
+  {
+    "id": "12",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【一人】であるく。",
+    "answers": [
+      "ひとり"
+    ]
+  },
+  {
+    "id": "13",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【二人】であそぶ。",
+    "answers": [
+      "ふたり"
+    ]
+  },
+  {
+    "id": "14",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【三人】であそぶ。",
+    "answers": [
+      "さんにん"
+    ]
+  },
+  {
+    "id": "15",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【七夕】のかざりをつくる。",
+    "answers": [
+      "たなばた"
+    ]
+  },
+  {
+    "id": "16",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【水田】に水を入れる。",
+    "answers": [
+      "すいでん"
+    ]
+  },
+  {
+    "id": "17",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【火山】からけむりが出る。",
+    "answers": [
+      "かざん"
+    ]
+  },
+  {
+    "id": "18",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【山林】をまもる。",
+    "answers": [
+      "さんりん"
+    ]
+  },
+  {
+    "id": "19",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【竹林】の中をあるく。",
+    "answers": [
+      "ちくりん"
+    ]
+  },
+  {
+    "id": "20",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【大木】の下で休む。",
+    "answers": [
+      "たいぼく"
+    ]
+  },
+  {
+    "id": "21",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【小石】をひろう。",
+    "answers": [
+      "こいし"
+    ]
+  },
+  {
+    "id": "22",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【玉虫】を見つける。",
+    "answers": [
+      "たまむし"
+    ]
+  },
+  {
+    "id": "23",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【白玉】をたべる。",
+    "answers": [
+      "しらたま"
+    ]
+  },
+  {
+    "id": "24",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【生年月日】をかく。",
+    "answers": [
+      "せいねんがっぴ"
+    ]
+  },
+  {
+    "id": "25",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【学年】が上がる。",
+    "answers": [
+      "がくねん"
+    ]
+  },
+  {
+    "id": "26",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【入学】する。",
+    "answers": [
+      "にゅうがく"
+    ]
+  },
+  {
+    "id": "27",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【下校】する。",
+    "answers": [
+      "げこう"
+    ]
+  },
+  {
+    "id": "28",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【早口】で話す。",
+    "answers": [
+      "はやくち"
+    ]
+  },
+  {
+    "id": "29",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【空気】をすう。",
+    "answers": [
+      "くうき"
+    ]
+  },
+  {
+    "id": "30",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【雨天】のため、そとに出ない。",
+    "answers": [
+      "うてん"
+    ]
+  },
+  {
+    "id": "31",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【青空】がひろがる。",
+    "answers": [
+      "あおぞら"
+    ]
+  },
+  {
+    "id": "32",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【夕日】をながめる。",
+    "answers": [
+      "ゆうひ"
+    ]
+  },
+  {
+    "id": "33",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【正月】にあそぶ。",
+    "answers": [
+      "しょうがつ"
+    ]
+  },
+  {
+    "id": "34",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【左右】を見てわたる。",
+    "answers": [
+      "さゆう"
+    ]
+  },
+  {
+    "id": "35",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【出入口】をさがす。",
+    "answers": [
+      "でいりぐち"
+    ]
+  },
+  {
+    "id": "36",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【足音】がする。",
+    "answers": [
+      "あしおと"
+    ]
+  },
+  {
+    "id": "37",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【手足】をのばす。",
+    "answers": [
+      "てあし"
+    ]
+  },
+  {
+    "id": "38",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【目上】の人にあいさつする。",
+    "answers": [
+      "めうえ"
+    ]
+  },
+  {
+    "id": "39",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【文字】をかく。",
+    "answers": [
+      "もじ"
+    ]
+  },
+  {
+    "id": "40",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "reading",
+    "prompt": "【人力】でうごかす。",
+    "answers": [
+      "じんりき"
+    ]
+  },
+  {
+    "id": "41",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【引力】について学ぶ。",
+    "answers": [
+      "いんりょく"
+    ]
+  },
+  {
+    "id": "42",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【羽毛】のふとん。",
+    "answers": [
+      "うもう"
+    ]
+  },
+  {
+    "id": "43",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【雲間】から日がさす。",
+    "answers": [
+      "くもま"
+    ]
+  },
+  {
+    "id": "44",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【遠足】に出かける。",
+    "answers": [
+      "えんそく"
+    ]
+  },
+  {
+    "id": "45",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【科目】をえらぶ。",
+    "answers": [
+      "かもく"
+    ]
+  },
+  {
+    "id": "46",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【夏空】を見上げる。",
+    "answers": [
+      "なつぞら"
+    ]
+  },
+  {
+    "id": "47",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【家来】が王に会う。",
+    "answers": [
+      "けらい"
+    ]
+  },
+  {
+    "id": "48",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【画家】が絵をかく。",
+    "answers": [
+      "がか"
+    ]
+  },
+  {
+    "id": "49",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【会合】に出る。",
+    "answers": [
+      "かいごう"
+    ]
+  },
+  {
+    "id": "50",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【海外】へ行く。",
+    "answers": [
+      "かいがい"
+    ]
+  },
+  {
+    "id": "51",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【外科】の医者。",
+    "answers": [
+      "げか"
+    ]
+  },
+  {
+    "id": "52",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【三角】の形をかく。",
+    "answers": [
+      "さんかく"
+    ]
+  },
+  {
+    "id": "53",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【楽園】の絵をかく。",
+    "answers": [
+      "らくえん"
+    ]
+  },
+  {
+    "id": "54",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【活用】する。",
+    "answers": [
+      "かつよう"
+    ]
+  },
+  {
+    "id": "55",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【間近】で見る。",
+    "answers": [
+      "まぢか"
+    ]
+  },
+  {
+    "id": "56",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【岩石】をしらべる。",
+    "answers": [
+      "がんせき"
+    ]
+  },
+  {
+    "id": "57",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【汽船】に乗る。",
+    "answers": [
+      "きせん"
+    ]
+  },
+  {
+    "id": "58",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【日記】を書く。",
+    "answers": [
+      "にっき"
+    ]
+  },
+  {
+    "id": "59",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【帰国】する。",
+    "answers": [
+      "きこく"
+    ]
+  },
+  {
+    "id": "60",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【牛肉】を買う。",
+    "answers": [
+      "ぎゅうにく"
+    ]
+  },
+  {
+    "id": "61",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【強弱】をつける。",
+    "answers": [
+      "きょうじゃく"
+    ]
+  },
+  {
+    "id": "62",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【教会】の前を通る。",
+    "answers": [
+      "きょうかい"
+    ]
+  },
+  {
+    "id": "63",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【近道】を通る。",
+    "answers": [
+      "ちかみち"
+    ]
+  },
+  {
+    "id": "64",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【原形】をとどめる。",
+    "answers": [
+      "げんけい"
+    ]
+  },
+  {
+    "id": "65",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【元日】にあいさつする。",
+    "answers": [
+      "がんじつ"
+    ]
+  },
+  {
+    "id": "66",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【方言】を学ぶ。",
+    "answers": [
+      "ほうげん"
+    ]
+  },
+  {
+    "id": "67",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【古米】を使う。",
+    "answers": [
+      "こまい"
+    ]
+  },
+  {
+    "id": "68",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【工学】を学ぶ。",
+    "answers": [
+      "こうがく"
+    ]
+  },
+  {
+    "id": "69",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【公用】の車。",
+    "answers": [
+      "こうよう"
+    ]
+  },
+  {
+    "id": "70",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【光線】がさす。",
+    "answers": [
+      "こうせん"
+    ]
+  },
+  {
+    "id": "71",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【交点】を見つける。",
+    "answers": [
+      "こうてん"
+    ]
+  },
+  {
+    "id": "72",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【高台】にのぼる。",
+    "answers": [
+      "たかだい"
+    ]
+  },
+  {
+    "id": "73",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【黄色】の花。",
+    "answers": [
+      "きいろ"
+    ]
+  },
+  {
+    "id": "74",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【合間】に休む。",
+    "answers": [
+      "あいま"
+    ]
+  },
+  {
+    "id": "75",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【細心】のちゅういをはらう。",
+    "answers": [
+      "さいしん"
+    ]
+  },
+  {
+    "id": "76",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【計算】をくふうする。",
+    "answers": [
+      "けいさん"
+    ]
+  },
+  {
+    "id": "77",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "朝の【魚市場】へ行く。",
+    "answers": [
+      "うおいちば"
+    ]
+  },
+  {
+    "id": "78",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【直角】をかく。",
+    "answers": [
+      "ちょっかく"
+    ]
+  },
+  {
+    "id": "79",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【明朝】に出かける。",
+    "answers": [
+      "みょうちょう"
+    ]
+  },
+  {
+    "id": "80",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "reading",
+    "prompt": "【夜間】に工事をする。",
+    "answers": [
+      "やかん"
+    ]
+  },
+  {
+    "id": "81",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【悪化】を防ぐ。",
+    "answers": [
+      "あっか"
+    ]
+  },
+  {
+    "id": "82",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【安定】する。",
+    "answers": [
+      "あんてい"
+    ]
+  },
+  {
+    "id": "83",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【暗号】を解く。",
+    "answers": [
+      "あんごう"
+    ]
+  },
+  {
+    "id": "84",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【医局】で働く。",
+    "answers": [
+      "いきょく"
+    ]
+  },
+  {
+    "id": "85",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【委員】にえらばれる。",
+    "answers": [
+      "いいん"
+    ]
+  },
+  {
+    "id": "86",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【意外】な結果。",
+    "answers": [
+      "いがい"
+    ]
+  },
+  {
+    "id": "87",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【体育】の時間。",
+    "answers": [
+      "たいいく"
+    ]
+  },
+  {
+    "id": "88",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【飲食】のきまり。",
+    "answers": [
+      "いんしょく"
+    ]
+  },
+  {
+    "id": "89",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【運送】の仕事。",
+    "answers": [
+      "うんそう"
+    ]
+  },
+  {
+    "id": "90",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【横顔】をかく。",
+    "answers": [
+      "よこがお"
+    ]
+  },
+  {
+    "id": "91",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【温度】をはかる。",
+    "answers": [
+      "おんど"
+    ]
+  },
+  {
+    "id": "92",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【荷物】を運ぶ。",
+    "answers": [
+      "にもつ"
+    ]
+  },
+  {
+    "id": "93",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【開花】を待つ。",
+    "answers": [
+      "かいか"
+    ]
+  },
+  {
+    "id": "94",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "かぜをひいて【寒気】がする。",
+    "answers": [
+      "さむけ"
+    ]
+  },
+  {
+    "id": "95",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【感想】を書く。",
+    "answers": [
+      "かんそう"
+    ]
+  },
+  {
+    "id": "96",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【対岸】をながめる。",
+    "answers": [
+      "たいがん"
+    ]
+  },
+  {
+    "id": "97",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【起点】を決める。",
+    "answers": [
+      "きてん"
+    ]
+  },
+  {
+    "id": "98",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【客室】を整える。",
+    "answers": [
+      "きゃくしつ"
+    ]
+  },
+  {
+    "id": "99",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【究明】を進める。",
+    "answers": [
+      "きゅうめい"
+    ]
+  },
+  {
+    "id": "100",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【急所】を守る。",
+    "answers": [
+      "きゅうしょ"
+    ]
+  },
+  {
+    "id": "101",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【級友】と話す。",
+    "answers": [
+      "きゅうゆう"
+    ]
+  },
+  {
+    "id": "102",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【去る】人を見送る。",
+    "answers": [
+      "さる"
+    ]
+  },
+  {
+    "id": "103",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【局面】が変わる。",
+    "answers": [
+      "きょくめん"
+    ]
+  },
+  {
+    "id": "104",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【苦手】な問題。",
+    "answers": [
+      "にがて"
+    ]
+  },
+  {
+    "id": "105",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【係員】に聞く。",
+    "answers": [
+      "かかりいん"
+    ]
+  },
+  {
+    "id": "106",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "昼に【軽食】をとる。",
+    "answers": [
+      "けいしょく"
+    ]
+  },
+  {
+    "id": "107",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "顔の【血色】がよい。",
+    "answers": [
+      "けっしょく"
+    ]
+  },
+  {
+    "id": "108",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【決行】する。",
+    "answers": [
+      "けっこう"
+    ]
+  },
+  {
+    "id": "109",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "米を【研ぐ】。",
+    "answers": [
+      "とぐ"
+    ]
+  },
+  {
+    "id": "110",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【湖水】を調べる。",
+    "answers": [
+      "こすい"
+    ]
+  },
+  {
+    "id": "111",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【方向】を変える。",
+    "answers": [
+      "ほうこう"
+    ]
+  },
+  {
+    "id": "112",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【根本】から考える。",
+    "answers": [
+      "こんぽん"
+    ]
+  },
+  {
+    "id": "113",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【死角】に注意する。",
+    "answers": [
+      "しかく"
+    ]
+  },
+  {
+    "id": "114",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【指図】をする。",
+    "answers": [
+      "さしず"
+    ]
+  },
+  {
+    "id": "115",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【歯車】が回る。",
+    "answers": [
+      "はぐるま"
+    ]
+  },
+  {
+    "id": "116",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "手紙を【受け取る】。",
+    "answers": [
+      "うけとる"
+    ]
+  },
+  {
+    "id": "117",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【終始】落ち着いている。",
+    "answers": [
+      "しゅうし"
+    ]
+  },
+  {
+    "id": "118",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【重箱】に料理を入れる。",
+    "answers": [
+      "じゅうばこ"
+    ]
+  },
+  {
+    "id": "119",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【身近】な話題。",
+    "answers": [
+      "みぢか"
+    ]
+  },
+  {
+    "id": "120",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "reading",
+    "prompt": "【深まる】秋。",
+    "answers": [
+      "ふかまる"
+    ]
+  },
+  {
+    "id": "121",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【愛着】がわく。",
+    "answers": [
+      "あいちゃく"
+    ]
+  },
+  {
+    "id": "122",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【案内】をする。",
+    "answers": [
+      "あんない"
+    ]
+  },
+  {
+    "id": "123",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【衣食】の問題。",
+    "answers": [
+      "いしょく"
+    ]
+  },
+  {
+    "id": "124",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【位置】を示す。",
+    "answers": [
+      "いち"
+    ]
+  },
+  {
+    "id": "125",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【印刷】した紙。",
+    "answers": [
+      "いんさつ"
+    ]
+  },
+  {
+    "id": "126",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【栄養】をとる。",
+    "answers": [
+      "えいよう"
+    ]
+  },
+  {
+    "id": "127",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【塩分】を調べる。",
+    "answers": [
+      "えんぶん"
+    ]
+  },
+  {
+    "id": "128",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【億万】の星。",
+    "answers": [
+      "おくまん"
+    ]
+  },
+  {
+    "id": "129",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【加速】する車。",
+    "answers": [
+      "かそく"
+    ]
+  },
+  {
+    "id": "130",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "約束を【果たす】。",
+    "answers": [
+      "はたす"
+    ]
+  },
+  {
+    "id": "131",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【貨物】を運ぶ。",
+    "answers": [
+      "かもつ"
+    ]
+  },
+  {
+    "id": "132",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【課題】に取り組む。",
+    "answers": [
+      "かだい"
+    ]
+  },
+  {
+    "id": "133",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【改まる】態度。",
+    "answers": [
+      "あらたまる"
+    ]
+  },
+  {
+    "id": "134",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【機械】を使う。",
+    "answers": [
+      "きかい"
+    ]
+  },
+  {
+    "id": "135",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【害虫】を防ぐ。",
+    "answers": [
+      "がいちゅう"
+    ]
+  },
+  {
+    "id": "136",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【各自】で準備する。",
+    "answers": [
+      "かくじ"
+    ]
+  },
+  {
+    "id": "137",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【感覚】をみがく。",
+    "answers": [
+      "かんかく"
+    ]
+  },
+  {
+    "id": "138",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【完結】する物語。",
+    "answers": [
+      "かんけつ"
+    ]
+  },
+  {
+    "id": "139",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【管内】を調べる。",
+    "answers": [
+      "かんない"
+    ]
+  },
+  {
+    "id": "140",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【関心】を持つ。",
+    "answers": [
+      "かんしん"
+    ]
+  },
+  {
+    "id": "141",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【観点】を変える。",
+    "answers": [
+      "かんてん"
+    ]
+  },
+  {
+    "id": "142",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【願望】を語る。",
+    "answers": [
+      "がんぼう"
+    ]
+  },
+  {
+    "id": "143",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【希少】な生き物。",
+    "answers": [
+      "きしょう"
+    ]
+  },
+  {
+    "id": "144",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【四季】のうつり変わり。",
+    "answers": [
+      "しき"
+    ]
+  },
+  {
+    "id": "145",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【旗手】が先頭に立つ。",
+    "answers": [
+      "きしゅ"
+    ]
+  },
+  {
+    "id": "146",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【器用】に作る。",
+    "answers": [
+      "きよう"
+    ]
+  },
+  {
+    "id": "147",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【機会】を得る。",
+    "answers": [
+      "きかい"
+    ]
+  },
+  {
+    "id": "148",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【議題】を決める。",
+    "answers": [
+      "ぎだい"
+    ]
+  },
+  {
+    "id": "149",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【求める】答え。",
+    "answers": [
+      "もとめる"
+    ]
+  },
+  {
+    "id": "150",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【給水】をする。",
+    "answers": [
+      "きゅうすい"
+    ]
+  },
+  {
+    "id": "151",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【挙手】して答える。",
+    "answers": [
+      "きょしゅ"
+    ]
+  },
+  {
+    "id": "152",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【漁業】が盛んだ。",
+    "answers": [
+      "ぎょぎょう"
+    ]
+  },
+  {
+    "id": "153",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【共通】の意見。",
+    "answers": [
+      "きょうつう"
+    ]
+  },
+  {
+    "id": "154",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【協力】して進める。",
+    "answers": [
+      "きょうりょく"
+    ]
+  },
+  {
+    "id": "155",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【鏡面】が光る。",
+    "answers": [
+      "きょうめん"
+    ]
+  },
+  {
+    "id": "156",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【競う】二人。",
+    "answers": [
+      "きそう"
+    ]
+  },
+  {
+    "id": "157",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【北極】の氷。",
+    "answers": [
+      "ほっきょく"
+    ]
+  },
+  {
+    "id": "158",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【訓読】の練習。",
+    "answers": [
+      "くんどく"
+    ]
+  },
+  {
+    "id": "159",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【軍隊】の歴史。",
+    "answers": [
+      "ぐんたい"
+    ]
+  },
+  {
+    "id": "160",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "reading",
+    "prompt": "【群れ】が移動する。",
+    "answers": [
+      "むれ"
+    ]
+  },
+  {
+    "id": "161",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【圧力】がかかる。",
+    "answers": [
+      "あつりょく"
+    ]
+  },
+  {
+    "id": "162",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【移す】場所を決める。",
+    "answers": [
+      "うつす"
+    ]
+  },
+  {
+    "id": "163",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【因果】関係を考える。",
+    "answers": [
+      "いんが"
+    ]
+  },
+  {
+    "id": "164",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【永続】を目指す。",
+    "answers": [
+      "えいぞく"
+    ]
+  },
+  {
+    "id": "165",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【営利】を目的としない。",
+    "answers": [
+      "えいり"
+    ]
+  },
+  {
+    "id": "166",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【衛生】に気を配る。",
+    "answers": [
+      "えいせい"
+    ]
+  },
+  {
+    "id": "167",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【容易】な作業。",
+    "answers": [
+      "ようい"
+    ]
+  },
+  {
+    "id": "168",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【利益】を得る。",
+    "answers": [
+      "りえき"
+    ]
+  },
+  {
+    "id": "169",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【液体】の温度を測る。",
+    "answers": [
+      "えきたい"
+    ]
+  },
+  {
+    "id": "170",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【演説】を聞く。",
+    "answers": [
+      "えんぜつ"
+    ]
+  },
+  {
+    "id": "171",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【応答】を待つ。",
+    "answers": [
+      "おうとう"
+    ]
+  },
+  {
+    "id": "172",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【往復】の時間。",
+    "answers": [
+      "おうふく"
+    ]
+  },
+  {
+    "id": "173",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【可能】な方法。",
+    "answers": [
+      "かのう"
+    ]
+  },
+  {
+    "id": "174",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【仮定】を置く。",
+    "answers": [
+      "かてい"
+    ]
+  },
+  {
+    "id": "175",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【価格】を調べる。",
+    "answers": [
+      "かかく"
+    ]
+  },
+  {
+    "id": "176",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【河口】に近づく。",
+    "answers": [
+      "かこう"
+    ]
+  },
+  {
+    "id": "177",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【過程】を記録する。",
+    "answers": [
+      "かてい"
+    ]
+  },
+  {
+    "id": "178",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【快晴】の空。",
+    "answers": [
+      "かいせい"
+    ]
+  },
+  {
+    "id": "179",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【解く】問題を選ぶ。",
+    "answers": [
+      "とく"
+    ]
+  },
+  {
+    "id": "180",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【格差】を考える。",
+    "answers": [
+      "かくさ"
+    ]
+  },
+  {
+    "id": "181",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【確かめる】手順。",
+    "answers": [
+      "たしかめる"
+    ]
+  },
+  {
+    "id": "182",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【額面】の金額。",
+    "answers": [
+      "がくめん"
+    ]
+  },
+  {
+    "id": "183",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【刊行】された本。",
+    "answers": [
+      "かんこう"
+    ]
+  },
+  {
+    "id": "184",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【眼科】で目を診てもらう。",
+    "answers": [
+      "がんか"
+    ]
+  },
+  {
+    "id": "185",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【基準】を定める。",
+    "answers": [
+      "きじゅん"
+    ]
+  },
+  {
+    "id": "186",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【寄付】をする。",
+    "answers": [
+      "きふ"
+    ]
+  },
+  {
+    "id": "187",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【慣例】にしたがう。",
+    "answers": [
+      "かんれい"
+    ]
+  },
+  {
+    "id": "188",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【幹線】道路を通る。",
+    "answers": [
+      "かんせん"
+    ]
+  },
+  {
+    "id": "189",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【逆説】を述べる。",
+    "answers": [
+      "ぎゃくせつ"
+    ]
+  },
+  {
+    "id": "190",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【規則】を守る。",
+    "answers": [
+      "きそく"
+    ]
+  },
+  {
+    "id": "191",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【技術】を高める。",
+    "answers": [
+      "ぎじゅつ"
+    ]
+  },
+  {
+    "id": "192",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【義務】を果たす。",
+    "answers": [
+      "ぎむ"
+    ]
+  },
+  {
+    "id": "193",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【環境】を守る。",
+    "answers": [
+      "かんきょう"
+    ]
+  },
+  {
+    "id": "194",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【旧知】の友に会う。",
+    "answers": [
+      "きゅうち"
+    ]
+  },
+  {
+    "id": "195",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【居場所】を探す。",
+    "answers": [
+      "いばしょ"
+    ]
+  },
+  {
+    "id": "196",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "会わなくなって【久しい】。",
+    "answers": [
+      "ひさしい"
+    ]
+  },
+  {
+    "id": "197",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【許可】を得る。",
+    "answers": [
+      "きょか"
+    ]
+  },
+  {
+    "id": "198",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【均等】に分ける。",
+    "answers": [
+      "きんとう"
+    ]
+  },
+  {
+    "id": "199",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "【禁物】とされる行為。",
+    "answers": [
+      "きんもつ"
+    ]
+  },
+  {
+    "id": "200",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "reading",
+    "prompt": "文章の【構成】を考える。",
+    "answers": [
+      "こうせい"
+    ]
+  },
+  {
+    "id": "201",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【異議】を申し立てる。",
+    "answers": [
+      "いぎ"
+    ]
+  },
+  {
+    "id": "202",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【遺産】を受け継ぐ。",
+    "answers": [
+      "いさん"
+    ]
+  },
+  {
+    "id": "203",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【区域】を区切る。",
+    "answers": [
+      "くいき"
+    ]
+  },
+  {
+    "id": "204",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【宇宙】の研究。",
+    "answers": [
+      "うちゅう"
+    ]
+  },
+  {
+    "id": "205",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【映える】景色。",
+    "answers": [
+      "はえる"
+    ]
+  },
+  {
+    "id": "206",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "日程を【延ばす】。",
+    "answers": [
+      "のばす"
+    ]
+  },
+  {
+    "id": "207",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "川に【沿う】道。",
+    "answers": [
+      "そう"
+    ]
+  },
+  {
+    "id": "208",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "お世話になった人に【恩返し】をする。",
+    "answers": [
+      "おんがえし"
+    ]
+  },
+  {
+    "id": "209",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【我が国】の文化。",
+    "answers": [
+      "わがくに"
+    ]
+  },
+  {
+    "id": "210",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【灰色】の空。",
+    "answers": [
+      "はいいろ"
+    ]
+  },
+  {
+    "id": "211",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【拡張】する計画。",
+    "answers": [
+      "かくちょう"
+    ]
+  },
+  {
+    "id": "212",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "洗たく物を【干す】。",
+    "answers": [
+      "ほす"
+    ]
+  },
+  {
+    "id": "213",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【株式】の価格。",
+    "answers": [
+      "かぶしき"
+    ]
+  },
+  {
+    "id": "214",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【割愛】して説明する。",
+    "answers": [
+      "かつあい"
+    ]
+  },
+  {
+    "id": "215",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【閣議】で決定する。",
+    "answers": [
+      "かくぎ"
+    ]
+  },
+  {
+    "id": "216",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【改革】を進める。",
+    "answers": [
+      "かいかく"
+    ]
+  },
+  {
+    "id": "217",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【巻末】に表がある。",
+    "answers": [
+      "かんまつ"
+    ]
+  },
+  {
+    "id": "218",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "成功を【危ぶむ】声が上がる。",
+    "answers": [
+      "あやぶむ"
+    ]
+  },
+  {
+    "id": "219",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【簡潔】に述べる。",
+    "answers": [
+      "かんけつ"
+    ]
+  },
+  {
+    "id": "220",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【看板】をかかげる。",
+    "answers": [
+      "かんばん"
+    ]
+  },
+  {
+    "id": "221",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【指揮】をとる。",
+    "answers": [
+      "しき"
+    ]
+  },
+  {
+    "id": "222",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【貴重】な資料。",
+    "answers": [
+      "きちょう"
+    ]
+  },
+  {
+    "id": "223",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【疑う】理由がある。",
+    "answers": [
+      "うたがう"
+    ]
+  },
+  {
+    "id": "224",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【吸収】する仕組み。",
+    "answers": [
+      "きゅうしゅう"
+    ]
+  },
+  {
+    "id": "225",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【供える】花。",
+    "answers": [
+      "そなえる"
+    ]
+  },
+  {
+    "id": "226",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【筋道】を立てる。",
+    "answers": [
+      "すじみち"
+    ]
+  },
+  {
+    "id": "227",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【勤勉】な人。",
+    "answers": [
+      "きんべん"
+    ]
+  },
+  {
+    "id": "228",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【故郷】を思う。",
+    "answers": [
+      "こきょう",
+      "ふるさと"
+    ]
+  },
+  {
+    "id": "229",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【胸中】を語る。",
+    "answers": [
+      "きょうちゅう"
+    ]
+  },
+  {
+    "id": "230",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【劇的】な変化。",
+    "answers": [
+      "げきてき"
+    ]
+  },
+  {
+    "id": "231",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【系統】を調べる。",
+    "answers": [
+      "けいとう"
+    ]
+  },
+  {
+    "id": "232",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【敬う】気持ち。",
+    "answers": [
+      "うやまう"
+    ]
+  },
+  {
+    "id": "233",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【警告】を出す。",
+    "answers": [
+      "けいこく"
+    ]
+  },
+  {
+    "id": "234",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【激しい】雨。",
+    "answers": [
+      "はげしい"
+    ]
+  },
+  {
+    "id": "235",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【絹糸】を使う。",
+    "answers": [
+      "きぬいと"
+    ]
+  },
+  {
+    "id": "236",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【権限】を与える。",
+    "answers": [
+      "けんげん"
+    ]
+  },
+  {
+    "id": "237",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【憲法】を学ぶ。",
+    "answers": [
+      "けんぽう"
+    ]
+  },
+  {
+    "id": "238",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【源泉】を調べる。",
+    "answers": [
+      "げんせん"
+    ]
+  },
+  {
+    "id": "239",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【厳か】な式典。",
+    "answers": [
+      "おごそか"
+    ]
+  },
+  {
+    "id": "240",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "reading",
+    "prompt": "【己】を知る。",
+    "answers": [
+      "おのれ"
+    ]
+  },
+  {
+    "id": "241",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【一意専心】",
+    "answers": [
+      "いちいせんしん"
+    ]
+  },
+  {
+    "id": "242",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【温故知新】",
+    "answers": [
+      "おんこちしん"
+    ]
+  },
+  {
+    "id": "243",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【試行錯誤】",
+    "answers": [
+      "しこうさくご"
+    ]
+  },
+  {
+    "id": "244",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【臨機応変】",
+    "answers": [
+      "りんきおうへん"
+    ]
+  },
+  {
+    "id": "245",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【切磋琢磨】",
+    "answers": [
+      "せっさたくま"
+    ]
+  },
+  {
+    "id": "246",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【取捨選択】",
+    "answers": [
+      "しゅしゃせんたく"
+    ]
+  },
+  {
+    "id": "247",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【本末転倒】",
+    "answers": [
+      "ほんまつてんとう"
+    ]
+  },
+  {
+    "id": "248",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【因果応報】",
+    "answers": [
+      "いんがおうほう"
+    ]
+  },
+  {
+    "id": "249",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【自業自得】",
+    "answers": [
+      "じごうじとく"
+    ]
+  },
+  {
+    "id": "250",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【不言実行】",
+    "answers": [
+      "ふげんじっこう"
+    ]
+  },
+  {
+    "id": "251",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【有言実行】",
+    "answers": [
+      "ゆうげんじっこう"
+    ]
+  },
+  {
+    "id": "252",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【意気消沈】",
+    "answers": [
+      "いきしょうちん"
+    ]
+  },
+  {
+    "id": "253",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【意気投合】",
+    "answers": [
+      "いきとうごう"
+    ]
+  },
+  {
+    "id": "254",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【起死回生】",
+    "answers": [
+      "きしかいせい"
+    ]
+  },
+  {
+    "id": "255",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【前途多難】",
+    "answers": [
+      "ぜんとたなん"
+    ]
+  },
+  {
+    "id": "256",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【前代未聞】",
+    "answers": [
+      "ぜんだいみもん"
+    ]
+  },
+  {
+    "id": "257",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【疑心暗鬼】",
+    "answers": [
+      "ぎしんあんき"
+    ]
+  },
+  {
+    "id": "258",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【公明正大】",
+    "answers": [
+      "こうめいせいだい"
+    ]
+  },
+  {
+    "id": "259",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【正真正銘】",
+    "answers": [
+      "しょうしんしょうめい"
+    ]
+  },
+  {
+    "id": "260",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【優柔不断】",
+    "answers": [
+      "ゆうじゅうふだん"
+    ]
+  },
+  {
+    "id": "261",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【縦横無尽】",
+    "answers": [
+      "じゅうおうむじん"
+    ]
+  },
+  {
+    "id": "262",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【一朝一夕】",
+    "answers": [
+      "いっちょういっせき"
+    ]
+  },
+  {
+    "id": "263",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【四面楚歌】",
+    "answers": [
+      "しめんそか"
+    ]
+  },
+  {
+    "id": "264",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【付和雷同】",
+    "answers": [
+      "ふわらいどう"
+    ]
+  },
+  {
+    "id": "265",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【泰然自若】",
+    "answers": [
+      "たいぜんじじゃく"
+    ]
+  },
+  {
+    "id": "266",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【呉越同舟】",
+    "answers": [
+      "ごえつどうしゅう"
+    ]
+  },
+  {
+    "id": "267",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【画竜点睛】",
+    "answers": [
+      "がりょうてんせい",
+      "がりゅうてんせい"
+    ]
+  },
+  {
+    "id": "268",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【羊頭狗肉】",
+    "answers": [
+      "ようとうくにく"
+    ]
+  },
+  {
+    "id": "269",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【虎視眈々】",
+    "answers": [
+      "こしたんたん"
+    ]
+  },
+  {
+    "id": "270",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【乾坤一擲】",
+    "answers": [
+      "けんこんいってき"
+    ]
+  },
+  {
+    "id": "271",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【百花繚乱】",
+    "answers": [
+      "ひゃっかりょうらん"
+    ]
+  },
+  {
+    "id": "272",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【森羅万象】",
+    "answers": [
+      "しんらばんしょう"
+    ]
+  },
+  {
+    "id": "273",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【紆余曲折】",
+    "answers": [
+      "うよきょくせつ"
+    ]
+  },
+  {
+    "id": "274",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【栄枯盛衰】",
+    "answers": [
+      "えいこせいすい"
+    ]
+  },
+  {
+    "id": "275",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【人跡未踏】",
+    "answers": [
+      "じんせきみとう"
+    ]
+  },
+  {
+    "id": "276",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【千載一遇】",
+    "answers": [
+      "せんざいいちぐう"
+    ]
+  },
+  {
+    "id": "277",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【無我夢中】",
+    "answers": [
+      "むがむちゅう"
+    ]
+  },
+  {
+    "id": "278",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【大器晩成】",
+    "answers": [
+      "たいきばんせい"
+    ]
+  },
+  {
+    "id": "279",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【勇往邁進】",
+    "answers": [
+      "ゆうおうまいしん"
+    ]
+  },
+  {
+    "id": "280",
+    "group": "idiom",
+    "title": "四字熟語",
+    "kind": "reading",
+    "prompt": "【電光石火】",
+    "answers": [
+      "でんこうせっか"
+    ]
+  },
+  {
+    "id": "281",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【十人十色】",
+    "answers": [
+      "じゅうにんといろ"
+    ]
+  },
+  {
+    "id": "282",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一石二鳥】",
+    "answers": [
+      "いっせきにちょう"
+    ]
+  },
+  {
+    "id": "283",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【三日坊主】",
+    "answers": [
+      "みっかぼうず"
+    ]
+  },
+  {
+    "id": "284",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一心同体】",
+    "answers": [
+      "いっしんどうたい"
+    ]
+  },
+  {
+    "id": "285",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【二人三脚】",
+    "answers": [
+      "ににんさんきゃく"
+    ]
+  },
+  {
+    "id": "286",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【七転八起】",
+    "answers": [
+      "しちてんはっき"
+    ]
+  },
+  {
+    "id": "287",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一日一善】",
+    "answers": [
+      "いちにちいちぜん"
+    ]
+  },
+  {
+    "id": "288",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一長一短】",
+    "answers": [
+      "いっちょういったん"
+    ]
+  },
+  {
+    "id": "289",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一期一会】",
+    "answers": [
+      "いちごいちえ"
+    ]
+  },
+  {
+    "id": "290",
+    "group": "grade1",
+    "title": "小学1年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一進一退】",
+    "answers": [
+      "いっしんいったい"
+    ]
+  },
+  {
+    "id": "291",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【春夏秋冬】",
+    "answers": [
+      "しゅんかしゅうとう"
+    ]
+  },
+  {
+    "id": "292",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【半信半疑】",
+    "answers": [
+      "はんしんはんぎ"
+    ]
+  },
+  {
+    "id": "293",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一喜一憂】",
+    "answers": [
+      "いっきいちゆう"
+    ]
+  },
+  {
+    "id": "294",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【以心伝心】",
+    "answers": [
+      "いしんでんしん"
+    ]
+  },
+  {
+    "id": "295",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一生懸命】",
+    "answers": [
+      "いっしょうけんめい"
+    ]
+  },
+  {
+    "id": "296",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【朝三暮四】",
+    "answers": [
+      "ちょうさんぼし"
+    ]
+  },
+  {
+    "id": "297",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【弱肉強食】",
+    "answers": [
+      "じゃくにくきょうしょく"
+    ]
+  },
+  {
+    "id": "298",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【自給自足】",
+    "answers": [
+      "じきゅうじそく"
+    ]
+  },
+  {
+    "id": "299",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【大同小異】",
+    "answers": [
+      "だいどうしょうい"
+    ]
+  },
+  {
+    "id": "300",
+    "group": "grade2",
+    "title": "小学2年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一挙両得】",
+    "answers": [
+      "いっきょりょうとく"
+    ]
+  },
+  {
+    "id": "301",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【百発百中】",
+    "answers": [
+      "ひゃっぱつひゃくちゅう"
+    ]
+  },
+  {
+    "id": "302",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【日進月歩】",
+    "answers": [
+      "にっしんげっぽ"
+    ]
+  },
+  {
+    "id": "303",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【油断大敵】",
+    "answers": [
+      "ゆだんたいてき"
+    ]
+  },
+  {
+    "id": "304",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【有名無実】",
+    "answers": [
+      "ゆうめいむじつ"
+    ]
+  },
+  {
+    "id": "305",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【順風満帆】",
+    "answers": [
+      "じゅんぷうまんぱん"
+    ]
+  },
+  {
+    "id": "306",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【適材適所】",
+    "answers": [
+      "てきざいてきしょ"
+    ]
+  },
+  {
+    "id": "307",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【正々堂々】",
+    "answers": [
+      "せいせいどうどう"
+    ]
+  },
+  {
+    "id": "308",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【異口同音】",
+    "answers": [
+      "いくどうおん"
+    ]
+  },
+  {
+    "id": "309",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【自画自賛】",
+    "answers": [
+      "じがじさん"
+    ]
+  },
+  {
+    "id": "310",
+    "group": "grade3",
+    "title": "小学3年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一刀両断】",
+    "answers": [
+      "いっとうりょうだん"
+    ]
+  },
+  {
+    "id": "311",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【喜怒哀楽】",
+    "answers": [
+      "きどあいらく"
+    ]
+  },
+  {
+    "id": "312",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【三寒四温】",
+    "answers": [
+      "さんかんしおん"
+    ]
+  },
+  {
+    "id": "313",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【悪戦苦闘】",
+    "answers": [
+      "あくせんくとう"
+    ]
+  },
+  {
+    "id": "314",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【公平無私】",
+    "answers": [
+      "こうへいむし"
+    ]
+  },
+  {
+    "id": "315",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一部始終】",
+    "answers": [
+      "いちぶしじゅう"
+    ]
+  },
+  {
+    "id": "316",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【一念発起】",
+    "answers": [
+      "いちねんほっき"
+    ]
+  },
+  {
+    "id": "317",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【粉骨砕身】",
+    "answers": [
+      "ふんこつさいしん"
+    ]
+  },
+  {
+    "id": "318",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【先手必勝】",
+    "answers": [
+      "せんてひっしょう"
+    ]
+  },
+  {
+    "id": "319",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【危機一髪】",
+    "answers": [
+      "ききいっぱつ"
+    ]
+  },
+  {
+    "id": "320",
+    "group": "grade4",
+    "title": "小学4年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【起承転結】",
+    "answers": [
+      "きしょうてんけつ"
+    ]
+  },
+  {
+    "id": "321",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【臥薪嘗胆】",
+    "answers": [
+      "がしんしょうたん"
+    ]
+  },
+  {
+    "id": "322",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【明鏡止水】",
+    "answers": [
+      "めいきょうしすい"
+    ]
+  },
+  {
+    "id": "323",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【温厚篤実】",
+    "answers": [
+      "おんこうとくじつ"
+    ]
+  },
+  {
+    "id": "324",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【大義名分】",
+    "answers": [
+      "たいぎめいぶん"
+    ]
+  },
+  {
+    "id": "325",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【質実剛健】",
+    "answers": [
+      "しつじつごうけん"
+    ]
+  },
+  {
+    "id": "326",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【才色兼備】",
+    "answers": [
+      "さいしょくけんび"
+    ]
+  },
+  {
+    "id": "327",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【言語道断】",
+    "answers": [
+      "ごんごどうだん"
+    ]
+  },
+  {
+    "id": "328",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【波瀾万丈】",
+    "answers": [
+      "はらんばんじょう"
+    ]
+  },
+  {
+    "id": "329",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【暗中模索】",
+    "answers": [
+      "あんちゅうもさく"
+    ]
+  },
+  {
+    "id": "330",
+    "group": "grade5",
+    "title": "小学5年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【自由自在】",
+    "answers": [
+      "じゆうじざい"
+    ]
+  },
+  {
+    "id": "331",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【傍若無人】",
+    "answers": [
+      "ぼうじゃくぶじん"
+    ]
+  },
+  {
+    "id": "332",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【空前絶後】",
+    "answers": [
+      "くうぜんぜつご"
+    ]
+  },
+  {
+    "id": "333",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【疾風迅雷】",
+    "answers": [
+      "しっぷうじんらい"
+    ]
+  },
+  {
+    "id": "334",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【朝令暮改】",
+    "answers": [
+      "ちょうれいぼかい"
+    ]
+  },
+  {
+    "id": "335",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【換骨奪胎】",
+    "answers": [
+      "かんこつだったい"
+    ]
+  },
+  {
+    "id": "336",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【不撓不屈】",
+    "answers": [
+      "ふとうふくつ"
+    ]
+  },
+  {
+    "id": "337",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【支離滅裂】",
+    "answers": [
+      "しりめつれつ"
+    ]
+  },
+  {
+    "id": "338",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【虚心坦懐】",
+    "answers": [
+      "きょしんたんかい"
+    ]
+  },
+  {
+    "id": "339",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【巧言令色】",
+    "answers": [
+      "こうげんれいしょく"
+    ]
+  },
+  {
+    "id": "340",
+    "group": "grade6",
+    "title": "小学6年生の漢字",
+    "kind": "idiom_reading",
+    "prompt": "【厚顔無恥】",
+    "answers": [
+      "こうがんむち"
+    ]
+  },
+  {"id":"advanced-1","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"赤字と黒字を【相殺】して、最終的な損益を出した。","answers":["そうさい"]},
+  {"id":"advanced-2","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"隣の自治体との【折衝】を重ね、工事の日程を決めた。","answers":["せっしょう"]},
+  {"id":"advanced-3","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"休止していた事業が再開され、商店街は【欣喜雀躍】した。","answers":["きんきじゃくやく"]},
+  {"id":"advanced-4","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"長引く欠航で食料が底をつき、島の物資が【逼迫】した。","answers":["ひっぱく"]},
+  {"id":"advanced-5","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"共同作業を通じた信頼の【醸成】が、この研修の目的だ。","answers":["じょうせい"]},
+  {"id":"advanced-6","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"会議の直前に前提が覆り、担当者は【周章狼狽】した。","answers":["しゅうしょうろうばい"]},
+  {"id":"advanced-7","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"新方式の精度は、従来の測定法を大きく【凌駕】した。","answers":["りょうが"]},
+  {"id":"advanced-8","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"支出の明細を【精査】し、計算違いを見つけた。","answers":["せいさ"]},
+  {"id":"advanced-9","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"仲間を顧みず一人で進める彼の態度は【独断専行】だった。","answers":["どくだんせんこう"]},
+  {"id":"advanced-10","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"根拠のない主張だと【一蹴】せず、報告書をまず読んだ。","answers":["いっしゅう"]},
+  {"id":"advanced-11","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"条件が変わったため、先方が契約の【履行】を求めた。","answers":["りこう"]},
+  {"id":"advanced-12","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"長年の定説を覆す【驚天動地】の発見だった。","answers":["きょうてんどうち"]},
+  {"id":"advanced-13","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"完成図の制約が新しい発想を【阻害】していないか見直した。","answers":["そがい"]},
+  {"id":"advanced-14","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"制度の変更に伴う【弊害】も、事前に洗い出した。","answers":["へいがい"]},
+  {"id":"advanced-15","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"計画は【紆余曲折】を経て、ようやく実現した。","answers":["うよきょくせつ"]},
+  {"id":"advanced-16","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"相手の真意を【忖度】するより、本人に直接聞くことにした。","answers":["そんたく"]},
+  {"id":"advanced-17","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"未確認の噂を【鵜呑み】にせず、元資料に当たった。","answers":["うのみ"]},
+  {"id":"advanced-18","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"打ち合わせをしなくても互いの意図が伝わり、まさに【以心伝心】だった。","answers":["いしんでんしん"]},
+  {"id":"advanced-19","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"駅の屋根から雨水が一滴ずつ【滴る】。","answers":["したたる"]},
+  {"id":"advanced-20","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"交渉が長引き、【漸く】双方が条件に同意した。","answers":["ようやく"]},
+  {"id":"advanced-21","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"噂は事実と尾ひれが混じり、まさに【玉石混淆】だった。","answers":["ぎょくせきこんこう"]},
+  {"id":"advanced-22","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"試算の上限と結果を【照合】し、差分を表にまとめた。","answers":["しょうごう"]},
+  {"id":"advanced-23","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"その案件については【予て】から調査を続けている。","answers":["かねて"]},
+  {"id":"advanced-24","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"互いに短い一言で応酬するうちに、議論は【喧々囂々】となった。","answers":["けんけんごうごう"]},
+  {"id":"advanced-25","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"契約の範囲が【恣意】的に解釈されないよう、用語を定義した。","answers":["しい"]},
+  {"id":"advanced-26","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"先日の判断には【遺漏】があり、資料を補って再提出した。","answers":["いろう"]},
+  {"id":"advanced-27","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"前の失敗を反省し、準備を整えて【捲土重来】を期す。","answers":["けんどちょうらい","けんどじゅうらい"]},
+  {"id":"advanced-28","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"川沿いの堤防が【決壊】し、周辺道路が冠水した。","answers":["けっかい"]},
+  {"id":"advanced-29","group":"advanced","title":"上級・難読チャレンジ","kind":"reading","prompt":"経験が浅く、最初に書いた説明はまだ【拙い】ものだった。","answers":["つたない"]},
+  {"id":"advanced-30","group":"advanced","title":"上級・難読チャレンジ","kind":"idiom_reading","prompt":"急な質問に【当意即妙】の返事をして、場の空気を和らげた。","answers":["とういそくみょう"]}
+]
